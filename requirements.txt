@@ -1,0 +1,17 @@
+# Jackfruit – Link Failure Detection & Recovery
+# No third-party packages required.
+# Uses Python standard library only:
+#
+#   socket       – raw TCP socket programming
+#   ssl          – TLS/SSL wrapping (mTLS)
+#   threading    – concurrent switch sessions & watchdog
+#   json         – message serialisation
+#   struct       – length-prefix wire framing
+#   heapq        – Dijkstra priority queue
+#   statistics   – performance metrics
+#   subprocess   – OpenSSL certificate generation
+#   logging      – structured component logging
+#   time         – heartbeat timing & latency measurement
+#
+# Python version: 3.8+
+# External binary: openssl (on PATH) for certificate generation
